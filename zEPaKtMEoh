@@ -1,0 +1,22 @@
+import random
+
+names = ['Alice', 'Bob', 'Charlie', 'David', 'Eve']
+random.shuffle(names)
+
+for name in names:
+    print(name)
+
+lucky_number = random.randint(1, 100)
+print("Your lucky number is:", lucky_number)
+
+colors = ['red', 'blue', 'green', 'yellow', 'orange']
+lucky_color = random.choice(colors)
+print("Your lucky color is:", lucky_color)
+
+dice_1 = random.randint(1, 6)
+dice_2 = random.randint(1, 6)
+total = dice_1 + dice_2
+print("You rolled a total of:", total)
+
+random_list = random.sample(range(1, 100), 5)
+print("Random list:", random_list)
